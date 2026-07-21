@@ -1,0 +1,11 @@
+base_url: http://74aa445717fu.vicp.fun/
+access_password: ${CS_ACCESS_PASSWORD}
+browser: chromium
+browser_channel: msedge
+headless: true
+slow_mo_ms: 0
+navigation_timeout_ms: 30000
+answer_timeout_ms: 90000
+case_source: excel
+case_file: cases/automation_cases.xlsx
+artifacts_dir: artifacts
